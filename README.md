@@ -32,6 +32,7 @@ Not black-box.
 ---
 
 ## 📚 GeotechPython
+<img width="280" height="180" alt="20260129_banner_wordpress" src="https://github.com/user-attachments/assets/85f613f1-41af-46f9-a139-c3c08c8828fb" />
 
 A platform dedicated to helping geotechnical engineers:
 
